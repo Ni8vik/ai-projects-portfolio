@@ -32,6 +32,10 @@ a csv/json data maker using multiple methods including making gaussian blobs, sp
 
 A small, readable decision tree built from scratch with just NumPy and pandas — no scikit-learn. Supports Gini/entropy and numeric/categorical splits, so you can see exactly how a tree learns to split.
 
+### 🧠 autograd engine pure python
+
+an engine caplable of doing forward-pass, backward-pass, backpropagation, gradient-decent, perecptron-simulation, layer-simulation, MLP(multi-layer-perceptron), loss-fuction and training a neural-net in pure python without any existing libraries(numpy, pytorch, etc)
+
 ## Why this repo exists
 
 I started with Python and data analysis through **Technosharif** (a Sharif University-affiliated program), and I've been working through numpy, pandas, and scikit-learn before moving deeper into neural networks and deep learning. This repo is where that progression lives — from a from-scratch NumPy classifier to using real frameworks and real-world datasets to building an app powered by an LLM API.
