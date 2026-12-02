@@ -34,7 +34,7 @@ A small, readable decision tree built from scratch with just NumPy and pandas â€
 
 ### ðŸ§  autograd engine pure python
 
-an engine caplable of doing forward-pass, backward-pass, backpropagation, gradient-decent, perecptron-simulation, layer-simulation, MLP(multi-layer-perceptron), loss-fuction and training a neural-net in pure python without any existing libraries(numpy, pytorch, etc)
+an engine caplable of doing forward-pass, backward-pass, backpropagation, gradient-decent, perecptron-simulation, layer-simulation, MLP(multi-layer-perceptron), loss-fuction and training a neural-net in pure python without any existing libraries(tensorflow, pytorch, etc)
 
 ## Why this repo exists
 
