@@ -61,7 +61,7 @@ cd simple-neural-networks/<project-folder>
 
 - Adding proper `requirements.txt` files per project
 - More detail per project (architecture, results, sample outputs)
-- Moving deeper into deep learning and more complex architectures
+- making makemore from andrej karpathy toturaial
 
 ## Contact
 
